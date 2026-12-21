@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="avatarBg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1322" />
+      <stop offset="100%" stop-color="#151E33" />
+    </linearGradient>
+    <linearGradient id="avatarRing" x1="80" y1="60" x2="320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="24" fill="url(#avatarBg)" />
+  <circle cx="200" cy="200" r="142" stroke="url(#avatarRing)" stroke-width="2" />
+
+  <!-- Head -->
+  <circle cx="200" cy="154" r="52" fill="#1E293B" stroke="#334155" stroke-width="2" />
+
+  <!-- Shoulders -->
+  <path
+    d="M98 320C98 264 143 226 200 226C257 226 302 264 302 320"
+    fill="#1E293B"
+    stroke="#334155"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>
